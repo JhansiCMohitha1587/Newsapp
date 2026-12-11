@@ -49,3 +49,9 @@ This project was developed to understand web application development using PHP a
 ## Project Status
 
 Academic project – developed for learning and practical implementation of web technologies.
+
+## Student Details
+
+- Name: Jhansi C Mohitha
+- Registration Number: 24UG00355
+- University: Chanakya University
